@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body> 
+  <header>
+    <h1>Convert currencies<br><span>quickly and easily</span></h1>
+     <span>Real time exchange rates,simple  and secure</span><br><br>
+     </header>
+     <section>
+        <div class="box">
+    <input type="number" id="amount" placeholder="Enter amount">
+    <select id="from">
+        <option value="" selected disabled>FROM</option>
+    <option value="USD">US Dollar (USD)</option>
+    <option value="INR">Indian Rupee (INR)</option>
+    <option value="EUR">Euro (EUR)</option>
+    <option value="GBP">British Pound (GBP)</option>
+    <option value="JPY">Japanese Yen (JPY)</option>
+    <option value="AUD">Australian Dollar (AUD)</option>
+    <option value="CAD">Canadian Dollar (CAD)</option>
+    <option value="CHF">Swiss Franc (CHF)</option>
+    <option value="CNY">Chinese Yuan (CNY)</option>
+    <option value="SGD">Singapore Dollar (SGD)</option>
+    <option value="AED">UAE Dirham (AED)</option>
+    <option value="SAR">Saudi Riyal (SAR)</option>
+    <option value="MYR">Malaysian Ringgit (MYR)</option>
+    <option value="KRW">South Korean Won (KRW)</option>
+    <option value="THB">Thai Baht (THB)</option>
+</select>
+    <input type="text" id="total" readonly>
+<select id="to">
+    <option value="" selected disabled>TO</option>
+    <option value="USD">US Dollar (USD)</option>
+    <option value="INR">Indian Rupee (INR)</option>
+    <option value="EUR">Euro (EUR)</option>
+    <option value="GBP">British Pound (GBP)</option>
+    <option value="JPY">Japanese Yen (JPY)</option>
+    <option value="AUD">Australian Dollar (AUD)</option>
+    <option value="CAD">Canadian Dollar (CAD)</option>
+    <option value="CHF">Swiss Franc (CHF)</option>
+    <option value="CNY">Chinese Yuan (CNY)</option>
+    <option value="SGD">Singapore Dollar (SGD)</option>
+    <option value="AED">UAE Dirham (AED)</option>
+    <option value="SAR">Saudi Riyal (SAR)</option>
+    <option value="MYR">Malaysian Ringgit (MYR)</option>
+    <option value="KRW">South Korean Won (KRW)</option>
+    <option value="THB">Thai Baht (THB)</option>
+</select>
+
+  <br>
+    </div>
+        <button onclick="convert()">Convert</button>
+    </section>
+</body>
+</html>
